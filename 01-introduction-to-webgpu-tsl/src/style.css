@@ -10,7 +10,7 @@ body
     overflow: hidden;
 }
 
-.webgl
+.webgpu
 {
     position: fixed;
     top: 0;
